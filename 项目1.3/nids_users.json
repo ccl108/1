@@ -1,0 +1,9 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password_hash": "scrypt:32768:8:1$e4GdadxIJB4GrUyS$cf04ccf9f35821d0156e8f1681b9c25e5fd212ecfa12cc62c1d7f84fd1fd726de2a46ed284b390b46ea5f2afbb38973f3092f603a51c8377ab6be7895682fbf4",
+      "role": "admin"
+    }
+  ]
+}
